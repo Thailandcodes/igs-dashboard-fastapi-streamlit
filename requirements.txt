@@ -1,0 +1,12 @@
+streamlit
+pandas
+plotly
+requests
+fastapi
+uvicorn
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+nh3
+pytest
